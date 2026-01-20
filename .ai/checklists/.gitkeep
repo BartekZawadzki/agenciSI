@@ -1,0 +1,36 @@
+# ✅ Checklists Library
+
+> **Biblioteka checklistów dla różnych scenariuszy**
+
+## Jak używać
+
+Użyj odpowiedniej checklisty przed rozpoczęciem pracy lub przed merge.
+
+## 📚 Dostępne checklisty
+
+- [`pre-implementation-checklist.md`](pre-implementation-checklist.md) - Checklist przed implementacją
+- [`pre-merge-checklist.md`](pre-merge-checklist.md) - Checklist przed merge
+- [`security-checklist.md`](security-checklist.md) - Security checklist
+- [`performance-checklist.md`](performance-checklist.md) - Performance checklist
+- [`documentation-checklist.md`](documentation-checklist.md) - Documentation checklist
+- [`testing-checklist.md`](testing-checklist.md) - Testing checklist
+
+## 🎯 Kiedy używać
+
+### Przed implementacją
+- Użyj `pre-implementation-checklist.md` aby upewnić się, że wszystko jest gotowe
+
+### Przed merge
+- Użyj `pre-merge-checklist.md` aby zweryfikować jakość przed merge
+
+### Przed release
+- Użyj wszystkich checklistów:
+  - `security-checklist.md`
+  - `performance-checklist.md`
+  - `documentation-checklist.md`
+  - `testing-checklist.md`
+
+---
+
+**💡 Wskazówka:** Nie pomijaj checklistów - to oszczędza czas i zapobiega błędom!
+

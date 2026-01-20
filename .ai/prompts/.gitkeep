@@ -1,0 +1,29 @@
+# 📝 Prompts Library
+
+> **Biblioteka gotowych promptów do użycia z agentami**
+
+## Jak używać
+
+Skopiuj odpowiedni prompt z tego folderu i użyj w Cursor Chat.
+
+## 📚 Dostępne prompty
+
+- [`db-prompts.md`](db-prompts.md) - Prompty dla Database Agent
+- [`api-prompts.md`](api-prompts.md) - Prompty dla API Agent
+- [`frontend-prompts.md`](frontend-prompts.md) - Prompty dla Frontend Agent
+- [`qa-prompts.md`](qa-prompts.md) - Prompty dla QA Agent
+- [`devops-prompts.md`](devops-prompts.md) - Prompty dla DevOps Agent
+- [`security-prompts.md`](security-prompts.md) - Prompty dla Security Agent
+- [`common-prompts.md`](common-prompts.md) - Wspólne prompty dla wszystkich agentów
+
+## 🎯 Quick Start
+
+1. Wybierz odpowiedni plik promptów
+2. Skopiuj prompt i dostosuj do swojego przypadku
+3. Zaznacz odpowiednie pliki w Cursor (agent + rules + dokumentacja)
+4. Wklej prompt w Cursor Chat
+
+---
+
+**💡 Wskazówka:** Używaj konkretnych przykładów z tych plików zamiast wymyślać własne!
+
